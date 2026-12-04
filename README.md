@@ -1,4 +1,4 @@
-﻿# 🍽️ Babji Caterers & Hall
+# 🍽️ Babji Caterers & Hall
 
 [![Next.js](https://img.shields.io/badge/Next.js-15.0-black?style=for-the-badge&logo=next.js)](https://nextjs.org/)
 [![React](https://img.shields.io/badge/React-19.0-blue?style=for-the-badge&logo=react)](https://react.dev/)
@@ -119,3 +119,37 @@ This repository is pre-configured for zero-friction deployment on [Vercel](https
 ## 📄 License & Credits
 
 Distributed under the MIT License. Built with ❤️ for **Babji Caterers & Hall**, Mumbai.
+
+---
+
+## Component Demonstrations
+
+Key UI components and modules included in this repository:
+
+- `src/components/AboutShelfSection.tsx`
+- `src/components/AnimatedNumberBasic.tsx`
+- `src/components/Carousel3D.tsx`
+- `src/components/DepthCarousel.tsx`
+- `src/components/EnquiryForm.tsx`
+- `src/components/Footer.tsx`
+- `src/components/Gallery.tsx`
+- `src/components/Header.tsx`
+
+**Usage Example:**
+```tsx
+// Import and mount any component from its module path, e.g.:
+import Component from "./src/components/AboutShelfSection";
+
+export function Demo() {
+  return <Component />;
+}
+```
+> Run the local dev server (`Installation` above) to explore all interactive component states in the browser.
+
+## Development Roadmap
+
+Planned features and open-source milestones are tracked in [ROADMAP.md](./ROADMAP.md).
+
+## Contributing
+
+Contributions, issues, and feature requests are welcome! See [CONTRIBUTING.md](./CONTRIBUTING.md) for guidelines.
